@@ -13,12 +13,7 @@ class HomeView extends GetView<HomeController> {
         title: const Text('Daftar Produk'),
         backgroundColor: const Color(0xFF050505),
         centerTitle: false,
-        actions: [
-          IconButton(
-            icon: const Icon(Icons.shopping_cart_outlined),
-            onPressed: () => Get.toNamed('/favorite'),
-          ),
-        ],
+        
       ),
       body: Obx(() {
         if (controller.isLoading.value) {
